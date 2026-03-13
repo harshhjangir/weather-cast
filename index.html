@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeatherCast</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="toggle">
+<button onclick="toggleTheme()">🌙</button>
+</div>
+
+<div class="container">
+
+<h1>WeatherCast</h1>
+
+<div class="search-box">
+<input type="text" id="cityInput" placeholder="Enter city name">
+<button onclick="getWeather()">Search</button>
+<button onclick="getLocationWeather()">📍</button>
+</div>
+
+<div id="loading" class="loading hidden">Loading...</div>
+
+<div id="weatherBox" class="weather hidden">
+
+<h2 id="cityName"></h2>
+<p id="dateTime"></p>
+
+<img id="weatherIcon">
+
+<h3 id="temperature"></h3>
+<p id="humidity"></p>
+
+</div>
+
+<div id="forecast" class="forecast"></div>
+
+<p id="error" class="error"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
